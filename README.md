@@ -56,9 +56,18 @@ The page runs in a single narrative arc from problem to booking:
 | 8 | Next step | `#book` | Full-width CTA band |
 | 9 | FAQ | `#faq` | Five objection-handling answers |
 
-The primary CTA is a `mailto:` link to `hello@quotefront.com` with a pre-filled
-"Demo request" subject line. Change this in `index.html` to point at a real booking
-system (Calendly, Cal.com, HubSpot) when one is in place.
+### Calls to action
+
+The nav and hero "Book a demo" buttons are in-page anchors to `#book`. The CTA band at
+`#book` holds the two real conversion paths:
+
+| Path | Destination |
+| --- | --- |
+| Primary — "Book a demo" | https://cal.com/northboundsoftwarestudio/scope-call (opens in a new tab) |
+| Secondary — email fallback | `hello@northboundsoftwarestudio.com`, subject pre-filled with "Quotefront demo request" |
+
+Quotefront is built and run by [Northbound Software Studio](https://northboundsoftwarestudio.com),
+so both routes point at Northbound's scope-call booking and shared inbox.
 
 ---
 

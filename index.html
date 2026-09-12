@@ -586,6 +586,10 @@ footer{
 @media (min-width:720px){.foot-inner{flex-direction:row;justify-content:space-between;align-items:center}}
 .foot-inner .logo{color:#fff}
 footer small{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.05em}
+.foot-right{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+@media (min-width:720px){.foot-right{align-items:flex-end;text-align:right}}
+.made-by{margin:0;font-family:var(--font-mono);font-size:.7rem;letter-spacing:.02em;color:#7C93B0}
+.made-by a{color:#fff;font-weight:600}
 
 /* ---------- reveal animations ---------- */
 .reveal{
@@ -889,7 +893,10 @@ footer small{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.05em}
       <span class="logo-mark">QF</span>
       Quotefront
     </a>
-    <small>© 2026 Quotefront · Quotes stay yours. We just make them faster.</small>
+    <div class="foot-right">
+      <small>&copy; 2026 Quotefront · Quotes stay yours. We just make them faster.</small>
+      <p class="made-by">Made by <a href="https://northboundsoftwarestudio.com" target="_blank" rel="noopener">Northbound Software Studio</a></p>
+    </div>
   </div>
 </footer>
 
